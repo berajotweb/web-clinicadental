@@ -7,17 +7,22 @@ const Header = () => {
         <header className="top">
             <a className="brand" href="#inicio">
                 {/* <img src={`${import.meta.env.BASE_URL}logo.png`} alt={clinic.name} /> */}
-                <TbDental  aria-hidden="true" size={30} />
+                <TbDental aria-hidden="true" size={30} />
             </a>
-            
-            <nav> 
+
+            <nav>
                 <a href="#servicios">Servicios</a>
                 <a href="#agenda">Agendar</a>
                 <a href="#contacto">Contacto</a>
             </nav>
-            <a className="btn small" href={`tel:${clinic.phone.replace(/\s/g, "")}`}>Llamar</a>
+            <a
+                className="btn small"
+                href={`tel:${clinic.phone.replace(/\s/g, "")}`}
+            >
+                Llamar
+            </a>
         </header>
     );
-}
+};
 
 export default Header;

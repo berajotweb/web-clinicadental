@@ -1,5 +1,5 @@
 import react from "react";
-import {services} from "../data/data.js";
+import { services } from "../data/data.js";
 
 const Services = () => {
   return (
@@ -15,6 +15,6 @@ const Services = () => {
       </div>
     </section>
   );
-}
+};
 
 export default Services;
