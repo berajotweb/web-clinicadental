@@ -1,8 +1,8 @@
 // Edita aquí los datos de la clínica. Las imágenes son provisionales.
 export const clinic = {
-  // name: "CM Dental Care",
+  name: "CM Dental Care",
   name: "Clinica Dental",
-  slogan: "Tu clínica dental favorita",
+  // slogan: "Tu clínica dental favorita",
   city: "Juticalpa, Barrio el Campo, Una Cuadra al norte de Hospital San Francisco.",
   phone: "+504000000", // reemplazar por el número real
   whatsapp: "+504000000", // código de país + número, sin signos

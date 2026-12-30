@@ -19,9 +19,9 @@ const Hero = () => {
     return (
         <section className="hero" id="inicio" ref={ref} onMouseMove={onMove}>
             <div className="hero-text">
-                <h1>{clinic.slogan}</h1>
+                <h1>{clinic.name}</h1>
                 <p className="lead">
-                    Cuidamos tu sonrisa con atención cercana y tratamientos
+                    { clinic.slogan }, cuidamos tu sonrisa con atención cercana y tratamientos
                     modernos, sin complicarte la consulta.
                 </p>
             </div>
