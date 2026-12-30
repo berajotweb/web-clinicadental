@@ -1,10 +1,11 @@
 // Edita aquí los datos de la clínica. Las imágenes son provisionales.
 export const clinic = {
-  name: "CM Dental Care",
+  // name: "CM Dental Care",
+  name: "Clinica Dental",
   slogan: "Tu clínica dental favorita",
   city: "Juticalpa, Barrio el Campo, Una Cuadra al norte de Hospital San Francisco.",
-  phone: "+50488551413", // reemplazar por el número real
-  whatsapp: "+50488551413", // código de país + número, sin signos
+  phone: "+504000000", // reemplazar por el número real
+  whatsapp: "+504000000", // código de país + número, sin signos
   hours: "Lunes a viernes, 7:00 a. m. a 5:00 p. m.",
 };
 // prueba
@@ -35,6 +36,8 @@ export const schedule = {
 
 // Redes sociales
 export const social = {
-  facebook: "https://www.facebook.com/CMDentalCareHN",
-  instagram: "https://www.instagram.com/cmdentalcarehn",
+  // facebook: "https://www.facebook.com/CMDentalCareHN",
+  // instagram: "https://www.instagram.com/cmdentalcarehn",
+  facebook: "#",
+  instagram: "#",
 };
