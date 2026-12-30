@@ -7,7 +7,7 @@ export const clinic = {
   whatsapp: "+50488551413", // código de país + número, sin signos
   hours: "Lunes a viernes, 7:00 a. m. a 5:00 p. m.",
 };
-
+// prueba
 const img = (seed, w = 800, h = 900) => `https://images.unsplash.com/photo-1643660527071-52e37cf7c7ea?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D--`;
 
 export const images = {
